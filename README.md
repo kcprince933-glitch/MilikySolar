@@ -8,4 +8,4 @@ Its a simple rotating solar system for the visualization of actual solar system
 # The limiting Reason
 I have made this small version of my main idea as I couldn't complete it without js because i am developing it for boba drops where js isn't allowed
 
-<p align="center"><h1>Thanks for visiting my repo</h1></p>
+<p align="center">                      <h1>Thanks for visiting my repo</h1></p>
